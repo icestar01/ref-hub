@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Codrops (인기 모션·인터랙션 코드)",
+    "source_type": "rss",
+    "category": "motion",
+    "enabled": true,
+    "config": {"url": "https://tympanus.net/codrops/feed/", "limit": 12}
+  },
+  {
+    "name": "GitHub 인기 모션그래픽·웹GL (⭐ Top)",
+    "source_type": "github_search",
+    "category": "motion",
+    "enabled": true,
+    "config": {"query": "(gsap OR threejs OR remotion OR webgl OR animation) stars:>2000", "sort": "stars", "limit": 12}
+  },
+  {
+    "name": "GitHub 인기 UI·디자인 컴포넌트 (⭐ Top)",
+    "source_type": "github_search",
+    "category": "design",
+    "enabled": true,
+    "config": {"query": "(shadcn OR tailwind OR design-system OR ui-components) stars:>3000", "sort": "stars", "limit": 12}
+  },
+  {
+    "name": "GitHub 인기 AI 영상·음성·3D 오픈소스 (⭐ Top)",
+    "source_type": "github_search",
+    "category": "3d-video-image",
+    "enabled": true,
+    "config": {"query": "(video-generation OR text-to-speech OR gaussian-splatting) stars:>1000", "sort": "stars", "limit": 12}
+  },
+  {
+    "name": "Minimal Gallery (미니멀 웹 디자인 쇼케이스)",
+    "source_type": "rss",
+    "category": "design",
+    "enabled": true,
+    "config": {"url": "https://minimal.gallery/feed/", "limit": 12}
+  },
+  {
+    "name": "CSS-Tricks (프론트엔드·모션·디자인)",
+    "source_type": "rss",
+    "category": "design",
+    "enabled": true,
+    "config": {"url": "https://css-tricks.com/feed/", "limit": 10}
+  },
+  {
+    "name": "Smashing Magazine (UI/UX 디자인)",
+    "source_type": "rss",
+    "category": "design",
+    "enabled": true,
+    "config": {"url": "https://www.smashingmagazine.com/feed/", "limit": 10}
+  },
+  {
+    "name": "Hacker News Show HN (인기 1인개발·프로덕트)",
+    "source_type": "hackernews",
+    "category": "monetization",
+    "enabled": true,
+    "config": {"tags": "show_hn", "query": "", "limit": 15}
+  },
+  {
+    "name": "Hacker News SaaS·수익화 인사이트",
+    "source_type": "hackernews",
+    "category": "monetization",
+    "enabled": true,
+    "config": {"tags": "story", "query": "SaaS", "limit": 12}
+  },
+  {
+    "name": "GitHub 오픈소스 SaaS·수익화 스타터킷",
+    "source_type": "github_search",
+    "category": "monetization",
+    "enabled": true,
+    "config": {"query": "(saas-boilerplate OR stripe-saas OR indie-hacker) stars:>500", "sort": "stars", "limit": 10}
+  },
+  {
+    "name": "DEV.to 인기 웹·AI·인디해커 글",
+    "source_type": "rss",
+    "category": "monetization",
+    "enabled": true,
+    "config": {"url": "https://dev.to/feed/tag/saas", "limit": 10}
+  },
+  {
+    "name": "Product Hunt 최신 인기 프로덕트",
+    "source_type": "rss",
+    "category": "monetization",
+    "enabled": true,
+    "config": {"url": "https://www.producthunt.com/feed", "limit": 12}
+  }
+]
